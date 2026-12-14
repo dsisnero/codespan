@@ -12,3 +12,5 @@
 ._*
 *.log
 coverage/
+
+/plans/project/

@@ -1,0 +1,4900 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "source_revision": "b56329354ce0ecbe4afe7c85f7b76417678a5ef8",
+    "source_manifest_sha256": "7e5b633726248b6d5609dc7c62b08cdc20d3f0dd45ef324026ce1793dc5f3149",
+    "parser_mode": "tree-sitter",
+    "parser_version": "15",
+    "tool": "porting",
+    "tool_version": "1"
+  },
+  "scope": {
+    "include_paths": [
+      "codespan/src",
+      "codespan-lsp/src",
+      "codespan-reporting/src"
+    ],
+    "exclude_patterns": []
+  },
+  "kinds": [
+    "constant",
+    "constructor",
+    "function",
+    "interface",
+    "macro",
+    "method",
+    "namespace",
+    "test",
+    "type"
+  ],
+  "rows": [
+    {
+      "id": "codespan-lsp/src/lib.rs::constant::tests.UNICODE",
+      "subject": {
+        "kind": "constant",
+        "name": "tests.UNICODE"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-lsp/src/lib.rs::function::byte_index_to_position",
+      "subject": {
+        "kind": "function",
+        "name": "byte_index_to_position"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-lsp/src/lib.rs::function::byte_span_to_range",
+      "subject": {
+        "kind": "function",
+        "name": "byte_span_to_range"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-lsp/src/lib.rs::function::character_to_line_offset",
+      "subject": {
+        "kind": "function",
+        "name": "character_to_line_offset"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-lsp/src/lib.rs::function::location_to_position",
+      "subject": {
+        "kind": "function",
+        "name": "location_to_position"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-lsp/src/lib.rs::function::position_to_byte_index",
+      "subject": {
+        "kind": "function",
+        "name": "position_to_byte_index"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-lsp/src/lib.rs::function::range_to_byte_span",
+      "subject": {
+        "kind": "function",
+        "name": "range_to_byte_span"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-lsp/src/lib.rs::namespace::tests",
+      "subject": {
+        "kind": "namespace",
+        "name": "tests"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.bug",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.bug"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.error",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.error"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.help",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.help"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.new",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.new"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.note",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.note"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.warning",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.warning"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.with_code",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.with_code"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.with_label",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.with_label"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.with_labels",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.with_labels"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.with_labels_iter",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.with_labels_iter"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.with_message",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.with_message"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.with_note",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.with_note"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.with_notes",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.with_notes"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Diagnostic.with_notes_iter",
+      "subject": {
+        "kind": "method",
+        "name": "Diagnostic.with_notes_iter"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Label.new",
+      "subject": {
+        "kind": "method",
+        "name": "Label.new"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Label.primary",
+      "subject": {
+        "kind": "method",
+        "name": "Label.primary"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Label.secondary",
+      "subject": {
+        "kind": "method",
+        "name": "Label.secondary"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::method::Label.with_message",
+      "subject": {
+        "kind": "method",
+        "name": "Label.with_message"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::type::Diagnostic",
+      "subject": {
+        "kind": "type",
+        "name": "Diagnostic"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::type::Label",
+      "subject": {
+        "kind": "type",
+        "name": "Label"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::type::LabelStyle",
+      "subject": {
+        "kind": "type",
+        "name": "LabelStyle"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/diagnostic.rs::type::Severity",
+      "subject": {
+        "kind": "type",
+        "name": "Severity"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::constant::test.TEST_SOURCE",
+      "subject": {
+        "kind": "constant",
+        "name": "test.TEST_SOURCE"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::function::column_index",
+      "subject": {
+        "kind": "function",
+        "name": "column_index"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::function::line_starts",
+      "subject": {
+        "kind": "function",
+        "name": "line_starts"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::interface::Files",
+      "subject": {
+        "kind": "interface",
+        "name": "Files"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files.column_number",
+      "subject": {
+        "kind": "method",
+        "name": "Files.column_number"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files.line_index",
+      "subject": {
+        "kind": "method",
+        "name": "Files.line_index"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files.line_number",
+      "subject": {
+        "kind": "method",
+        "name": "Files.line_number"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files.line_range",
+      "subject": {
+        "kind": "method",
+        "name": "Files.line_range"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files.location",
+      "subject": {
+        "kind": "method",
+        "name": "Files.location"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files.name",
+      "subject": {
+        "kind": "method",
+        "name": "Files.name"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files.source",
+      "subject": {
+        "kind": "method",
+        "name": "Files.source"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files<'a> for SimpleFile.line_index",
+      "subject": {
+        "kind": "method",
+        "name": "Files<'a> for SimpleFile.line_index"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files<'a> for SimpleFile.line_range",
+      "subject": {
+        "kind": "method",
+        "name": "Files<'a> for SimpleFile.line_range"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files<'a> for SimpleFile.name",
+      "subject": {
+        "kind": "method",
+        "name": "Files<'a> for SimpleFile.name"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files<'a> for SimpleFile.source",
+      "subject": {
+        "kind": "method",
+        "name": "Files<'a> for SimpleFile.source"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files<'a> for SimpleFiles.line_index",
+      "subject": {
+        "kind": "method",
+        "name": "Files<'a> for SimpleFiles.line_index"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files<'a> for SimpleFiles.line_range",
+      "subject": {
+        "kind": "method",
+        "name": "Files<'a> for SimpleFiles.line_range"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files<'a> for SimpleFiles.name",
+      "subject": {
+        "kind": "method",
+        "name": "Files<'a> for SimpleFiles.name"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::Files<'a> for SimpleFiles.source",
+      "subject": {
+        "kind": "method",
+        "name": "Files<'a> for SimpleFiles.source"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::From<core::fmt::Error> for Error.from",
+      "subject": {
+        "kind": "method",
+        "name": "From<core::fmt::Error> for Error.from"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::From<std::io::Error> for Error.from",
+      "subject": {
+        "kind": "method",
+        "name": "From<std::io::Error> for Error.from"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::RustError for Error.source",
+      "subject": {
+        "kind": "method",
+        "name": "RustError for Error.source"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::SimpleFile.line_start",
+      "subject": {
+        "kind": "method",
+        "name": "SimpleFile.line_start"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::SimpleFile.name",
+      "subject": {
+        "kind": "method",
+        "name": "SimpleFile.name"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::SimpleFile.new",
+      "subject": {
+        "kind": "method",
+        "name": "SimpleFile.new"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::SimpleFile.source",
+      "subject": {
+        "kind": "method",
+        "name": "SimpleFile.source"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::SimpleFiles.add",
+      "subject": {
+        "kind": "method",
+        "name": "SimpleFiles.add"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::SimpleFiles.get",
+      "subject": {
+        "kind": "method",
+        "name": "SimpleFiles.get"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::SimpleFiles.new",
+      "subject": {
+        "kind": "method",
+        "name": "SimpleFiles.new"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::method::core::fmt::Display for Error.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "core::fmt::Display for Error.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::namespace::test",
+      "subject": {
+        "kind": "namespace",
+        "name": "test"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::type::Error",
+      "subject": {
+        "kind": "type",
+        "name": "Error"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::type::Files<'a> for SimpleFile.FileId",
+      "subject": {
+        "kind": "type",
+        "name": "Files<'a> for SimpleFile.FileId"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::type::Files<'a> for SimpleFile.Name",
+      "subject": {
+        "kind": "type",
+        "name": "Files<'a> for SimpleFile.Name"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::type::Files<'a> for SimpleFile.Source",
+      "subject": {
+        "kind": "type",
+        "name": "Files<'a> for SimpleFile.Source"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::type::Files<'a> for SimpleFiles.FileId",
+      "subject": {
+        "kind": "type",
+        "name": "Files<'a> for SimpleFiles.FileId"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::type::Files<'a> for SimpleFiles.Name",
+      "subject": {
+        "kind": "type",
+        "name": "Files<'a> for SimpleFiles.Name"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::type::Files<'a> for SimpleFiles.Source",
+      "subject": {
+        "kind": "type",
+        "name": "Files<'a> for SimpleFiles.Source"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::type::Location",
+      "subject": {
+        "kind": "type",
+        "name": "Location"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::type::SimpleFile",
+      "subject": {
+        "kind": "type",
+        "name": "SimpleFile"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/files.rs::type::SimpleFiles",
+      "subject": {
+        "kind": "type",
+        "name": "SimpleFiles"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/lib.rs::namespace::diagnostic",
+      "subject": {
+        "kind": "namespace",
+        "name": "diagnostic"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/lib.rs::namespace::files",
+      "subject": {
+        "kind": "namespace",
+        "name": "files"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/lib.rs::namespace::term",
+      "subject": {
+        "kind": "namespace",
+        "name": "term"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::Chars.ascii",
+      "subject": {
+        "kind": "method",
+        "name": "Chars.ascii"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::Chars.box_drawing",
+      "subject": {
+        "kind": "method",
+        "name": "Chars.box_drawing"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::Default for Chars.default",
+      "subject": {
+        "kind": "method",
+        "name": "Default for Chars.default"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::Default for Config.default",
+      "subject": {
+        "kind": "method",
+        "name": "Default for Config.default"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.Default for Styles.default",
+      "subject": {
+        "kind": "method",
+        "name": "styles.Default for Styles.default"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.Styles.header",
+      "subject": {
+        "kind": "method",
+        "name": "styles.Styles.header"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.Styles.header_message",
+      "subject": {
+        "kind": "method",
+        "name": "styles.Styles.header_message"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.Styles.label",
+      "subject": {
+        "kind": "method",
+        "name": "styles.Styles.label"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.Styles.line_number",
+      "subject": {
+        "kind": "method",
+        "name": "styles.Styles.line_number"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.Styles.no_color",
+      "subject": {
+        "kind": "method",
+        "name": "styles.Styles.no_color"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.Styles.note_bullet",
+      "subject": {
+        "kind": "method",
+        "name": "styles.Styles.note_bullet"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.Styles.source_border",
+      "subject": {
+        "kind": "method",
+        "name": "styles.Styles.source_border"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.StylesWriter.new",
+      "subject": {
+        "kind": "method",
+        "name": "styles.StylesWriter.new"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.WriteStyle for StylesWriter.reset",
+      "subject": {
+        "kind": "method",
+        "name": "styles.WriteStyle for StylesWriter.reset"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.WriteStyle for StylesWriter.set_header",
+      "subject": {
+        "kind": "method",
+        "name": "styles.WriteStyle for StylesWriter.set_header"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.WriteStyle for StylesWriter.set_header_message",
+      "subject": {
+        "kind": "method",
+        "name": "styles.WriteStyle for StylesWriter.set_header_message"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.WriteStyle for StylesWriter.set_label",
+      "subject": {
+        "kind": "method",
+        "name": "styles.WriteStyle for StylesWriter.set_label"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.WriteStyle for StylesWriter.set_line_number",
+      "subject": {
+        "kind": "method",
+        "name": "styles.WriteStyle for StylesWriter.set_line_number"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.WriteStyle for StylesWriter.set_note_bullet",
+      "subject": {
+        "kind": "method",
+        "name": "styles.WriteStyle for StylesWriter.set_note_bullet"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.WriteStyle for StylesWriter.set_source_border",
+      "subject": {
+        "kind": "method",
+        "name": "styles.WriteStyle for StylesWriter.set_source_border"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.std::io::Write for StylesWriter.flush",
+      "subject": {
+        "kind": "method",
+        "name": "styles.std::io::Write for StylesWriter.flush"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::styles.std::io::Write for StylesWriter.write",
+      "subject": {
+        "kind": "method",
+        "name": "styles.std::io::Write for StylesWriter.write"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::super::renderer::WriteStyle for T.reset",
+      "subject": {
+        "kind": "method",
+        "name": "super::renderer::WriteStyle for T.reset"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::super::renderer::WriteStyle for T.set_header",
+      "subject": {
+        "kind": "method",
+        "name": "super::renderer::WriteStyle for T.set_header"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::super::renderer::WriteStyle for T.set_header_message",
+      "subject": {
+        "kind": "method",
+        "name": "super::renderer::WriteStyle for T.set_header_message"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::super::renderer::WriteStyle for T.set_label",
+      "subject": {
+        "kind": "method",
+        "name": "super::renderer::WriteStyle for T.set_label"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::super::renderer::WriteStyle for T.set_line_number",
+      "subject": {
+        "kind": "method",
+        "name": "super::renderer::WriteStyle for T.set_line_number"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::super::renderer::WriteStyle for T.set_note_bullet",
+      "subject": {
+        "kind": "method",
+        "name": "super::renderer::WriteStyle for T.set_note_bullet"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::method::super::renderer::WriteStyle for T.set_source_border",
+      "subject": {
+        "kind": "method",
+        "name": "super::renderer::WriteStyle for T.set_source_border"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::namespace::styles",
+      "subject": {
+        "kind": "namespace",
+        "name": "styles"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::type::Chars",
+      "subject": {
+        "kind": "type",
+        "name": "Chars"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::type::Config",
+      "subject": {
+        "kind": "type",
+        "name": "Config"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::type::DisplayStyle",
+      "subject": {
+        "kind": "type",
+        "name": "DisplayStyle"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::type::styles.Styles",
+      "subject": {
+        "kind": "type",
+        "name": "styles.Styles"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/config.rs::type::styles.StylesWriter",
+      "subject": {
+        "kind": "type",
+        "name": "styles.StylesWriter"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/mod.rs::function::emit",
+      "subject": {
+        "kind": "function",
+        "name": "emit"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/mod.rs::function::emit_into_string",
+      "subject": {
+        "kind": "function",
+        "name": "emit_into_string"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/mod.rs::function::emit_to_io_write",
+      "subject": {
+        "kind": "function",
+        "name": "emit_to_io_write"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/mod.rs::function::emit_to_string",
+      "subject": {
+        "kind": "function",
+        "name": "emit_to_string"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/mod.rs::function::emit_to_write_style",
+      "subject": {
+        "kind": "function",
+        "name": "emit_to_write_style"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/mod.rs::function::emit_with_style",
+      "subject": {
+        "kind": "function",
+        "name": "emit_with_style"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/mod.rs::namespace::config",
+      "subject": {
+        "kind": "namespace",
+        "name": "config"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/mod.rs::namespace::renderer",
+      "subject": {
+        "kind": "namespace",
+        "name": "renderer"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/mod.rs::namespace::tests",
+      "subject": {
+        "kind": "namespace",
+        "name": "tests"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/mod.rs::namespace::views",
+      "subject": {
+        "kind": "namespace",
+        "name": "views"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::function::hanging_labels",
+      "subject": {
+        "kind": "function",
+        "name": "hanging_labels"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::function::is_overlapping",
+      "subject": {
+        "kind": "function",
+        "name": "is_overlapping"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::function::label_priority_key",
+      "subject": {
+        "kind": "function",
+        "name": "label_priority_key"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::interface::WriteStyle",
+      "subject": {
+        "kind": "interface",
+        "name": "WriteStyle"
+      },
+      "decision": {
+        "recorded_status": "missing",
+        "notes": "auto-generated"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::PlainWriter.new",
+      "subject": {
+        "kind": "method",
+        "name": "PlainWriter.new"
+      },
+      "decision": {
+        "recorded_status": "missing",
+        "notes": "auto-generated"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.border_left",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.border_left"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.border_left_break",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.border_left_break"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.caret_pointers",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.caret_pointers"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.char_metrics",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.char_metrics"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.chars",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.chars"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.inner_gutter",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.inner_gutter"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.inner_gutter_column",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.inner_gutter_column"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.inner_gutter_space",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.inner_gutter_space"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.label_multi_bottom_caret",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.label_multi_bottom_caret"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.label_multi_bottom_left",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.label_multi_bottom_left"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.label_multi_left",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.label_multi_left"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.label_multi_top_caret",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.label_multi_top_caret"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.label_multi_top_left",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.label_multi_top_left"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.new",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.new"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.outer_gutter",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.outer_gutter"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.outer_gutter_number",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.outer_gutter_number"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.render_empty",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.render_empty"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.render_header",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.render_header"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.render_snippet_break",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.render_snippet_break"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.render_snippet_empty",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.render_snippet_empty"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.render_snippet_note",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.render_snippet_note"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.render_snippet_source",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.render_snippet_source"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.render_snippet_start",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.render_snippet_start"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::Renderer.snippet_locus",
+      "subject": {
+        "kind": "method",
+        "name": "Renderer.snippet_locus"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for PlainWriter.reset",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for PlainWriter.reset"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for PlainWriter.set_header",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for PlainWriter.set_header"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for PlainWriter.set_header_message",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for PlainWriter.set_header_message"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for PlainWriter.set_label",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for PlainWriter.set_label"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for PlainWriter.set_line_number",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for PlainWriter.set_line_number"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for PlainWriter.set_note_bullet",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for PlainWriter.set_note_bullet"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for PlainWriter.set_source_border",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for PlainWriter.set_source_border"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for Renderer.reset",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for Renderer.reset"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for Renderer.set_header",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for Renderer.set_header"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for Renderer.set_header_message",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for Renderer.set_header_message"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for Renderer.set_label",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for Renderer.set_label"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for Renderer.set_line_number",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for Renderer.set_line_number"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for Renderer.set_note_bullet",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for Renderer.set_note_bullet"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for Renderer.set_source_border",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for Renderer.set_source_border"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for WriteStyleByRef.reset",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for WriteStyleByRef.reset"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for WriteStyleByRef.set_header",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for WriteStyleByRef.set_header"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for WriteStyleByRef.set_header_message",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for WriteStyleByRef.set_header_message"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for WriteStyleByRef.set_label",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for WriteStyleByRef.set_label"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for WriteStyleByRef.set_line_number",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for WriteStyleByRef.set_line_number"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for WriteStyleByRef.set_note_bullet",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for WriteStyleByRef.set_note_bullet"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle for WriteStyleByRef.set_source_border",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle for WriteStyleByRef.set_source_border"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle.reset",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle.reset"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle.set_header",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle.set_header"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle.set_header_message",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle.set_header_message"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle.set_label",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle.set_label"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle.set_line_number",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle.set_line_number"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle.set_note_bullet",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle.set_note_bullet"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyle.set_source_border",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyle.set_source_border"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::WriteStyleByRef.new",
+      "subject": {
+        "kind": "method",
+        "name": "WriteStyleByRef.new"
+      },
+      "decision": {
+        "recorded_status": "missing",
+        "notes": "auto-generated"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::core::fmt::Write for PlainWriter.write_char",
+      "subject": {
+        "kind": "method",
+        "name": "core::fmt::Write for PlainWriter.write_char"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::core::fmt::Write for PlainWriter.write_fmt",
+      "subject": {
+        "kind": "method",
+        "name": "core::fmt::Write for PlainWriter.write_fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::core::fmt::Write for PlainWriter.write_str",
+      "subject": {
+        "kind": "method",
+        "name": "core::fmt::Write for PlainWriter.write_str"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::core::fmt::Write for Renderer.write_char",
+      "subject": {
+        "kind": "method",
+        "name": "core::fmt::Write for Renderer.write_char"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::core::fmt::Write for Renderer.write_fmt",
+      "subject": {
+        "kind": "method",
+        "name": "core::fmt::Write for Renderer.write_fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::core::fmt::Write for Renderer.write_str",
+      "subject": {
+        "kind": "method",
+        "name": "core::fmt::Write for Renderer.write_str"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::core::fmt::Write for WriteStyleByRef.write_char",
+      "subject": {
+        "kind": "method",
+        "name": "core::fmt::Write for WriteStyleByRef.write_char"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::core::fmt::Write for WriteStyleByRef.write_fmt",
+      "subject": {
+        "kind": "method",
+        "name": "core::fmt::Write for WriteStyleByRef.write_fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::core::fmt::Write for WriteStyleByRef.write_str",
+      "subject": {
+        "kind": "method",
+        "name": "core::fmt::Write for WriteStyleByRef.write_str"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::std::io::Write for PlainWriter.flush",
+      "subject": {
+        "kind": "method",
+        "name": "std::io::Write for PlainWriter.flush"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::std::io::Write for PlainWriter.write",
+      "subject": {
+        "kind": "method",
+        "name": "std::io::Write for PlainWriter.write"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::std::io::Write for Renderer.flush",
+      "subject": {
+        "kind": "method",
+        "name": "std::io::Write for Renderer.flush"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::std::io::Write for Renderer.write",
+      "subject": {
+        "kind": "method",
+        "name": "std::io::Write for Renderer.write"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::std::io::Write for WriteStyleByRef.flush",
+      "subject": {
+        "kind": "method",
+        "name": "std::io::Write for WriteStyleByRef.flush"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::method::std::io::Write for WriteStyleByRef.write",
+      "subject": {
+        "kind": "method",
+        "name": "std::io::Write for WriteStyleByRef.write"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::type::GeneralWriteResult",
+      "subject": {
+        "kind": "type",
+        "name": "GeneralWriteResult"
+      },
+      "decision": {
+        "recorded_status": "missing",
+        "notes": "auto-generated"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::type::Locus",
+      "subject": {
+        "kind": "type",
+        "name": "Locus"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::type::Metrics",
+      "subject": {
+        "kind": "type",
+        "name": "Metrics"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::type::MultiLabel",
+      "subject": {
+        "kind": "type",
+        "name": "MultiLabel"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::type::PlainWriter",
+      "subject": {
+        "kind": "type",
+        "name": "PlainWriter"
+      },
+      "decision": {
+        "recorded_status": "missing",
+        "notes": "auto-generated"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::type::Renderer",
+      "subject": {
+        "kind": "type",
+        "name": "Renderer"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::type::SingleLabel",
+      "subject": {
+        "kind": "type",
+        "name": "SingleLabel"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::type::Underline",
+      "subject": {
+        "kind": "type",
+        "name": "Underline"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::type::VerticalBound",
+      "subject": {
+        "kind": "type",
+        "name": "VerticalBound"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/renderer.rs::type::WriteStyleByRef",
+      "subject": {
+        "kind": "type",
+        "name": "WriteStyleByRef"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/views.rs::function::count_digits",
+      "subject": {
+        "kind": "function",
+        "name": "count_digits"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/views.rs::method::RichDiagnostic.new",
+      "subject": {
+        "kind": "method",
+        "name": "RichDiagnostic.new"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/term/views.rs::method::RichDiagnostic.render",
+      "subject": {
+        "kind": "method",
+        "name": "RichDiagnostic.render"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/views.rs::method::ShortDiagnostic.new",
+      "subject": {
+        "kind": "method",
+        "name": "ShortDiagnostic.new"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/term/views.rs::method::ShortDiagnostic.render",
+      "subject": {
+        "kind": "method",
+        "name": "ShortDiagnostic.render"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan-reporting/src/term/views.rs::type::RichDiagnostic",
+      "subject": {
+        "kind": "type",
+        "name": "RichDiagnostic"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan-reporting/src/term/views.rs::type::ShortDiagnostic",
+      "subject": {
+        "kind": "type",
+        "name": "ShortDiagnostic"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/file.rs::constant::FileId.OFFSET",
+      "subject": {
+        "kind": "constant",
+        "name": "FileId.OFFSET"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::constant::test.TEST_SOURCE",
+      "subject": {
+        "kind": "constant",
+        "name": "test.TEST_SOURCE"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::function::line_starts",
+      "subject": {
+        "kind": "function",
+        "name": "line_starts"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::Default for Files.default",
+      "subject": {
+        "kind": "method",
+        "name": "Default for Files.default"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::File.last_line_index",
+      "subject": {
+        "kind": "method",
+        "name": "File.last_line_index"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::File.line_index",
+      "subject": {
+        "kind": "method",
+        "name": "File.line_index"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::File.line_span",
+      "subject": {
+        "kind": "method",
+        "name": "File.line_span"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::File.line_start",
+      "subject": {
+        "kind": "method",
+        "name": "File.line_start"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::File.location",
+      "subject": {
+        "kind": "method",
+        "name": "File.location"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::File.name",
+      "subject": {
+        "kind": "method",
+        "name": "File.name"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::File.new",
+      "subject": {
+        "kind": "method",
+        "name": "File.new"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::File.source",
+      "subject": {
+        "kind": "method",
+        "name": "File.source"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::File.source_slice",
+      "subject": {
+        "kind": "method",
+        "name": "File.source_slice"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::File.source_span",
+      "subject": {
+        "kind": "method",
+        "name": "File.source_span"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::File.update",
+      "subject": {
+        "kind": "method",
+        "name": "File.update"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::FileId.get",
+      "subject": {
+        "kind": "method",
+        "name": "FileId.get"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::FileId.new",
+      "subject": {
+        "kind": "method",
+        "name": "FileId.new"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::Files.add",
+      "subject": {
+        "kind": "method",
+        "name": "Files.add"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::Files.get",
+      "subject": {
+        "kind": "method",
+        "name": "Files.get"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::Files.get_mut",
+      "subject": {
+        "kind": "method",
+        "name": "Files.get_mut"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::Files.line_index",
+      "subject": {
+        "kind": "method",
+        "name": "Files.line_index"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::Files.line_span",
+      "subject": {
+        "kind": "method",
+        "name": "Files.line_span"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::Files.location",
+      "subject": {
+        "kind": "method",
+        "name": "Files.location"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::Files.name",
+      "subject": {
+        "kind": "method",
+        "name": "Files.name"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::Files.new",
+      "subject": {
+        "kind": "method",
+        "name": "Files.new"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/file.rs::method::Files.source",
+      "subject": {
+        "kind": "method",
+        "name": "Files.source"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::Files.source_slice",
+      "subject": {
+        "kind": "method",
+        "name": "Files.source_slice"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::Files.source_span",
+      "subject": {
+        "kind": "method",
+        "name": "Files.source_span"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::Files.update",
+      "subject": {
+        "kind": "method",
+        "name": "Files.update"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::codespan_reporting::files::Files<'a> for Files.line_index",
+      "subject": {
+        "kind": "method",
+        "name": "codespan_reporting::files::Files<'a> for Files.line_index"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::codespan_reporting::files::Files<'a> for Files.line_range",
+      "subject": {
+        "kind": "method",
+        "name": "codespan_reporting::files::Files<'a> for Files.line_range"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::codespan_reporting::files::Files<'a> for Files.name",
+      "subject": {
+        "kind": "method",
+        "name": "codespan_reporting::files::Files<'a> for Files.name"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::method::codespan_reporting::files::Files<'a> for Files.source",
+      "subject": {
+        "kind": "method",
+        "name": "codespan_reporting::files::Files<'a> for Files.source"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::namespace::test",
+      "subject": {
+        "kind": "namespace",
+        "name": "test"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::type::File",
+      "subject": {
+        "kind": "type",
+        "name": "File"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::type::FileId",
+      "subject": {
+        "kind": "type",
+        "name": "FileId"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/file.rs::type::Files",
+      "subject": {
+        "kind": "type",
+        "name": "Files"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/file.rs::type::codespan_reporting::files::Files<'a> for Files.FileId",
+      "subject": {
+        "kind": "type",
+        "name": "codespan_reporting::files::Files<'a> for Files.FileId"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::type::codespan_reporting::files::Files<'a> for Files.Name",
+      "subject": {
+        "kind": "type",
+        "name": "codespan_reporting::files::Files<'a> for Files.Name"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/file.rs::type::codespan_reporting::files::Files<'a> for Files.Source",
+      "subject": {
+        "kind": "type",
+        "name": "codespan_reporting::files::Files<'a> for Files.Source"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::constant::Offset.ZERO",
+      "subject": {
+        "kind": "constant",
+        "name": "Offset.ZERO"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::interface::Index",
+      "subject": {
+        "kind": "interface",
+        "name": "Index"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/index.rs::interface::Offset",
+      "subject": {
+        "kind": "interface",
+        "name": "Offset"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/index.rs::macro::impl_index",
+      "subject": {
+        "kind": "macro",
+        "name": "impl_index"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::ByteIndex.to_usize",
+      "subject": {
+        "kind": "method",
+        "name": "ByteIndex.to_usize"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::ByteOffset.from_char_len",
+      "subject": {
+        "kind": "method",
+        "name": "ByteOffset.from_char_len"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/index.rs::method::ByteOffset.from_str_len",
+      "subject": {
+        "kind": "method",
+        "name": "ByteOffset.from_str_len"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::ByteOffset.to_usize",
+      "subject": {
+        "kind": "method",
+        "name": "ByteOffset.to_usize"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::ColumnIndex.number",
+      "subject": {
+        "kind": "method",
+        "name": "ColumnIndex.number"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::ColumnIndex.to_usize",
+      "subject": {
+        "kind": "method",
+        "name": "ColumnIndex.to_usize"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::Default for ByteOffset.default",
+      "subject": {
+        "kind": "method",
+        "name": "Default for ByteOffset.default"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::LineIndex.number",
+      "subject": {
+        "kind": "method",
+        "name": "LineIndex.number"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::LineIndex.to_usize",
+      "subject": {
+        "kind": "method",
+        "name": "LineIndex.to_usize"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::LineNumber.to_usize",
+      "subject": {
+        "kind": "method",
+        "name": "LineNumber.to_usize"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Debug for ByteIndex.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Debug for ByteIndex.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Debug for ByteOffset.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Debug for ByteOffset.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Debug for ColumnIndex.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Debug for ColumnIndex.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Debug for ColumnNumber.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Debug for ColumnNumber.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Debug for ColumnOffset.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Debug for ColumnOffset.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Debug for LineIndex.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Debug for LineIndex.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Debug for LineNumber.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Debug for LineNumber.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Debug for LineOffset.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Debug for LineOffset.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Display for ByteIndex.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Display for ByteIndex.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Display for ByteOffset.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Display for ByteOffset.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Display for ColumnIndex.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Display for ColumnIndex.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Display for ColumnNumber.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Display for ColumnNumber.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Display for ColumnOffset.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Display for ColumnOffset.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Display for LineIndex.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Display for LineIndex.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Display for LineNumber.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Display for LineNumber.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::method::fmt::Display for LineOffset.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Display for LineOffset.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/index.rs::type::ByteIndex",
+      "subject": {
+        "kind": "type",
+        "name": "ByteIndex"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/index.rs::type::ByteOffset",
+      "subject": {
+        "kind": "type",
+        "name": "ByteOffset"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/index.rs::type::ColumnIndex",
+      "subject": {
+        "kind": "type",
+        "name": "ColumnIndex"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/index.rs::type::ColumnNumber",
+      "subject": {
+        "kind": "type",
+        "name": "ColumnNumber"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/index.rs::type::ColumnOffset",
+      "subject": {
+        "kind": "type",
+        "name": "ColumnOffset"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/index.rs::type::LineIndex",
+      "subject": {
+        "kind": "type",
+        "name": "LineIndex"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/index.rs::type::LineNumber",
+      "subject": {
+        "kind": "type",
+        "name": "LineNumber"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/index.rs::type::LineOffset",
+      "subject": {
+        "kind": "type",
+        "name": "LineOffset"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/index.rs::type::RawIndex",
+      "subject": {
+        "kind": "type",
+        "name": "RawIndex"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/index.rs::type::RawOffset",
+      "subject": {
+        "kind": "type",
+        "name": "RawOffset"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/lib.rs::namespace::file",
+      "subject": {
+        "kind": "namespace",
+        "name": "file"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/lib.rs::namespace::index",
+      "subject": {
+        "kind": "namespace",
+        "name": "index"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/lib.rs::namespace::location",
+      "subject": {
+        "kind": "namespace",
+        "name": "location"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/lib.rs::namespace::span",
+      "subject": {
+        "kind": "namespace",
+        "name": "span"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/location.rs::method::Location.new",
+      "subject": {
+        "kind": "method",
+        "name": "Location.new"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/location.rs::type::Location",
+      "subject": {
+        "kind": "type",
+        "name": "Location"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/span.rs::method::Default for Span.default",
+      "subject": {
+        "kind": "method",
+        "name": "Default for Span.default"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/span.rs::method::From<Range<I>> for Span.from",
+      "subject": {
+        "kind": "method",
+        "name": "From<Range<I>> for Span.from"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/span.rs::method::From<Span> for Range.from#occ:v1:20d300ca4f044cd0535b0fd0ef514b3dd910ba8c2ccf309178b0b283164462b9",
+      "subject": {
+        "kind": "method",
+        "name": "From<Span> for Range.from"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/span.rs::method::From<Span> for Range.from#occ:v1:427356fab3e4ccd347af45e69805d6dbe36d5c321ef4ccdd8e5e0363e6321173",
+      "subject": {
+        "kind": "method",
+        "name": "From<Span> for Range.from"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/span.rs::method::Span.disjoint",
+      "subject": {
+        "kind": "method",
+        "name": "Span.disjoint"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/span.rs::method::Span.end",
+      "subject": {
+        "kind": "method",
+        "name": "Span.end"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/span.rs::method::Span.from_str",
+      "subject": {
+        "kind": "method",
+        "name": "Span.from_str"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/span.rs::method::Span.initial",
+      "subject": {
+        "kind": "method",
+        "name": "Span.initial"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/span.rs::method::Span.merge",
+      "subject": {
+        "kind": "method",
+        "name": "Span.merge"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/span.rs::method::Span.new",
+      "subject": {
+        "kind": "method",
+        "name": "Span.new"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    },
+    {
+      "id": "codespan/src/span.rs::method::Span.start",
+      "subject": {
+        "kind": "method",
+        "name": "Span.start"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/span.rs::method::fmt::Display for Span.fmt",
+      "subject": {
+        "kind": "method",
+        "name": "fmt::Display for Span.fmt"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/span.rs::namespace::test",
+      "subject": {
+        "kind": "namespace",
+        "name": "test"
+      },
+      "decision": {
+        "recorded_status": "missing"
+      },
+      "references": []
+    },
+    {
+      "id": "codespan/src/span.rs::type::Span",
+      "subject": {
+        "kind": "type",
+        "name": "Span"
+      },
+      "decision": {
+        "recorded_status": "ported",
+        "notes": "auto-generated"
+      },
+      "references": [
+        {
+          "role": "implementation",
+          "locator": "src/codespan/file.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/index.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/location.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/lsp.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/diagnostic.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/files.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/config.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/renderer.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/reporting/term/views.cr",
+          "scheme": "path"
+        },
+        {
+          "role": "implementation",
+          "locator": "src/codespan/span.cr",
+          "scheme": "path"
+        }
+      ]
+    }
+  ]
+}
